@@ -1,0 +1,8 @@
+
+{
+  "name": "AI Pulse Hub",
+  "description": "Real-time updates and news feed for the world's leading AI platforms including Gemini, Claude, and ChatGPT.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
